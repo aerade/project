@@ -1,0 +1,1 @@
+﻿$text = [System.IO.File]::ReadAllText("c:/Users/Сергей/Downloads/project/src/main.js", [System.Text.Encoding]::UTF8); $bytes = [System.Text.Encoding]::GetEncoding(1251).GetBytes($text); [System.IO.File]::WriteAllBytes("c:/Users/Сергей/Downloads/project/src/main.js", $bytes)
